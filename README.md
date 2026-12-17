@@ -1,4 +1,7 @@
 # tribal-heritage
+
+# TODO new structure for code: intent, structure, expression, runtime (testing nad usage mostly)
+# TODO: level up formula: expression, combination, abstraction (abstraction become expression and cycle, cycle)
 Things about programming i have learnt
 
 Everything in programming is input and Output. 
